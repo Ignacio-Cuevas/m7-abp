@@ -1,4 +1,6 @@
 # 🚩 ShowCase - Showcase de Productos
+**Link del proyecto:** [https://Ignacio-Cuevas.github.io/m7-abp/](https://Ignacio-Cuevas.github.io/m7-abp/)
+
 Aplicación moderna para el showcase y gestión administrativa de productos, construida con **Vue 3** y **Vuetify 4**.
 
 Este proyecto cumple con los estándares de arquitectura escalable, integración de datos en tiempo real y pruebas automatizadas.
